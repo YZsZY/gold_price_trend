@@ -1403,5 +1403,10 @@
     "date": "2026-12-06",
     "price": 800.0,
     "source": "Shanghai Gold Exchange Au99.99"
+  },
+  {
+    "date": "2026-12-07",
+    "price": 800.0,
+    "source": "Shanghai Gold Exchange Au99.99"
   }
 ]
