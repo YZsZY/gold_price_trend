@@ -1,10 +1,5 @@
 [
   {
-    "date": "2025-12-12",
-    "price": 964.25,
-    "source": "Shanghai Gold Exchange Au99.99"
-  },
-  {
     "date": "2025-12-15",
     "price": 976.82,
     "source": "Shanghai Gold Exchange Au99.99"
@@ -1406,6 +1401,11 @@
   },
   {
     "date": "2026-12-11",
+    "price": 789.99,
+    "source": "Shanghai Gold Exchange Au99.99"
+  },
+  {
+    "date": "2026-12-12",
     "price": 796.0,
     "source": "Shanghai Gold Exchange Au99.99"
   }
